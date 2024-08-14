@@ -96,7 +96,7 @@ Uge 4
 - Forstå hvordan man bygger skalerbare og omkostningseffektive serverless-applikationer
 - Lav et simpelt serverless-projekt ved hjælp af lærte tjenester
 
-Måned 4: Avancerede Emner og Projekter
+## Måned 4: Avancerede Emner og Projekter
 
 Uge 1
 
