@@ -1,1 +1,0 @@
-Her vil jeg tage jer på en magisk rejse gennem Javascript og React
