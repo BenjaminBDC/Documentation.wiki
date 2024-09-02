@@ -9,5 +9,6 @@ her bruger jeg Map, til at iterere igennem min liste af jokes. og viser det igen
 
 
 her er en simpel visning af maps: 
+
 ![image](https://github.com/user-attachments/assets/3d7dae53-2b55-4c05-9352-5b95686dbf18)
 
